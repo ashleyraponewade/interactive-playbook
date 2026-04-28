@@ -1,0 +1,1666 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bwFrame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" default_layout="pxabnsnfns10111100111" textdirection="ltr" textengine="DirectWrite" device="false" fontscale="100" captionFontScale="100" kbshortcuts="false" skip_nav_enabled="true" chromeless="false" preventUpscale="true" outputtype="undefined" theme="unified" themeAccentColor="0x114C8E">
+  <layouts>
+    <layout name="npnxnanbsnfns10111100111" font="Lato" controllayout="npnxnanbsnfns10111100111" colorscheme="pxabnsnfns10111100111" string_table="pxabnsnfns10111100111" />
+    <layout name="pxabnsnfns10111100111" font="Lato" controllayout="pxabnsnfns10111100111" colorscheme="pxabnsnfns10111100111" string_table="pxabnsnfns10111100111" />
+    <layout name="npxnabnsnfns10111100111" font="Lato" controllayout="npxnabnsnfns10111100111" colorscheme="pxabnsnfns10111100111" string_table="pxabnsnfns10111100111" />
+    <layout name="npnxnanbnsnfns10111100111" font="Lato" controllayout="npnxnanbnsnfns10111100111" colorscheme="pxabnsnfns10111100111" string_table="pxabnsnfns10111100111" />
+    <layout name="pxabnsnfns10111100110" font="Lato" controllayout="pxabnsnfns10111100110" colorscheme="pxabnsnfns10111100111" string_table="pxabnsnfns10111100111" />
+  </layouts>
+  <control_options>
+    <optiongroups>
+      <optiongroup name="sidebaroptions">
+        <options>
+          <option name="title_enabled" value="true">
+            <options>
+              <option name="title_text" value="Interactive Playbook" />
+            </options>
+          </option>
+          <option name="logo_enabled" value="false">
+            <options />
+          </option>
+          <option name="sidebar_enabled" value="true">
+            <options>
+              <option name="sidebarpos" value="left" />
+              <option name="closed" value="false" />
+            </options>
+          </option>
+          <optionlist name="tabs">
+            <listitems>
+              <listitem name="resources" value="true" group="linkright" />
+              <listitem name="outline" value="true" group="sidebar" />
+              <listitem name="glossary" value="false" group="sidebar" />
+              <listitem name="transcript" value="false" group="sidebar" />
+            </listitems>
+          </optionlist>
+          <option name="time_enabled" value="false">
+            <options>
+              <option name="time_format" value="" />
+            </options>
+          </option>
+          <option name="video_enabled" value="false">
+            <options>
+              <option name="height" value="135" />
+            </options>
+          </option>
+          <option name="logoAltText" />
+          <option name="logoAltTextEnabled" value="true" />
+        </options>
+      </optiongroup>
+      <optiongroup name="menuoptions">
+        <options>
+          <option name="flow" value="free" />
+          <option name="wraplistitems" value="false" />
+          <option name="tooltips" value="true" />
+          <option name="autocollapse" value="true" />
+          <option name="autonumber" value="false" />
+          <option name="enableresultsicons" value="true" />
+        </options>
+      </optiongroup>
+      <optiongroup name="controls">
+        <options>
+          <option name="volume" value="true" />
+          <option name="seekbar" value="true">
+            <options>
+              <option name="readonly" value="false" />
+              <option name="readonlyOnce" value="false" />
+            </options>
+          </option>
+          <option name="pauseplay" value="true" />
+          <option name="replay" value="true" />
+          <option name="search" value="true" />
+          <option name="closed_captions" value="true" />
+          <option name="settings" value="true" />
+          <option name="fullScreenToggle" value="true" />
+          <option name="playbackSpeedControl" value="true" />
+        </options>
+      </optiongroup>
+      <optiongroup name="bottombaroptions">
+        <options>
+          <option name="bottombar_enabled" value="true" />
+        </options>
+      </optiongroup>
+      <optiongroup name="buttonoptions">
+        <options>
+          <option name="next" value="icontext" />
+          <option name="previous" value="icontext" />
+          <option name="submit" value="icontext" />
+        </options>
+      </optiongroup>
+      <optiongroup name="ccOptions">
+        <options>
+          <option name="font" value="Lato" />
+          <option name="size" value="100" />
+          <option name="placement" value="100" />
+          <option name="backgroundColor" value="#000000FF" />
+          <option name="color" value="#FFFFFFFF" />
+          <option name="textShadow" value="1" />
+        </options>
+      </optiongroup>
+    </optiongroups>
+  </control_options>
+  <control_layouts>
+    <control_layout name="npnxnanbsnfns10111100111">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="true" />
+      <control name="submit" enabled="true" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pxabnsnfns10111100111">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="true" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="npxnabnsnfns10111100111">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="true" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="npnxnanbnsnfns10111100111">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pxabnsnfns10111100110">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="true" />
+      <control name="replay" enabled="true" />
+      <control name="pauseplay" enabled="true" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="true" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="true" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="false" />
+    </control_layout>
+  </control_layouts>
+  <colorschemes>
+    <colorscheme name="pxabnsnfns10111100111">
+      <color_group name="accessibility">
+        <group_colors>
+          <color name="focus_rect">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFF00" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="focus_rect_secondary">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x002060" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="HTML">
+        <group_colors>
+          <color name="htmlpage_bg_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x282828" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="preloader">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="infopanel">
+        <group_colors>
+          <color name="link_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="link_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="name_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="title_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x999999" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="infopanelpopup">
+        <group_colors>
+          <color name="link_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFF0000" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="link_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="name_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bio_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="timer">
+        <group_colors>
+          <color name="duration">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x3C3C3C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="elapsed">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFEE347" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="stroke">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC7C7C7" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="window">
+        <group_colors>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x316300" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x212121" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x4E4E4E" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x4E4E4E" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="20" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x454545" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="separator">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="editor">
+        <group_colors>
+          <color name="slide_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE2E2E2" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="html_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xD3D3D3" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_down">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x222222" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="listitem">
+        <group_colors>
+          <color name="scene_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected_text">
+            <fill type="linear" rotation="90" />
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90" />
+          </color>
+          <color name="selected">
+            <fill type="linear" rotation="90" />
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="viewed">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="6" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="lines">
+            <fill type="linear" rotation="90" />
+          </color>
+          <color name="selected_hover_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="glossary">
+        <group_colors>
+          <color name="selected_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="heading_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divc">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="notes">
+        <group_colors>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="resource">
+        <group_colors>
+          <color name="separator">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="6" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="outline">
+        <group_colors>
+          <color name="search_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="search_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2D2D2D" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divc">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="transcript">
+        <group_colors>
+          <color name="heading_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="div">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="tabs">
+        <group_colors>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="panel_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x212121" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bottom_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="seekcontrol">
+        <group_colors>
+          <color name="btn_icon_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB4B4B4" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="seek_position">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="60" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="seek_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="seek_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_icon_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_icon_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="searchinput">
+        <group_colors>
+          <color name="text_active">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg_active">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x292929" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="search_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover_glow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x457E13" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x3F8500" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="icon">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="outer_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="6" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg_in_tab">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x545454" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="scrollarea">
+        <group_colors>
+          <color name="detailb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6AA242" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="detaila">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2A5400" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x275000" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="icons">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2A5500" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x4B8A16" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB3B4B3" alpha="75" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_bg_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB3B4B3" alpha="75" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x479901" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="0">
+              <colors>
+                <color rgb="0x366F00" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="menu">
+        <group_colors>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x212121" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="generic_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="94" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="right_shadow">
+            <fill type="linear" rotation="0">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+                <color rgb="0x000000" alpha="30" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x454545" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="logo">
+        <group_colors>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x254B00" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="checkbox">
+        <group_colors>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xAFDD82" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="check">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2BC400" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2A5300" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="button">
+        <group_colors>
+          <color name="btn_icon_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_down">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_glow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_on_dark_background">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_on_dark_background_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="base">
+        <group_colors>
+          <color name="brandhighlight">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x114C8E" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="brandhighlight_secondary">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text_selected">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x454545" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="menu_shade">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x212121" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x282828" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x282828" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slide_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x282828" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="overlay_message">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="85" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="6" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="separator">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x454545" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="control_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="settings">
+        <group_colors>
+          <color name="panel_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x212121" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="panel_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="35" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="toggle_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x7C7C7C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="toggle_thumb_off">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xA2A2A2" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="toggle_track_on">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x114C8E" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="toggle_track_off">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="10" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="toggle_label">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="settings_border_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x454545" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="volume">
+        <group_colors>
+          <color name="panel_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x212121" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="thumb_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2B5500" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="thumb_inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2B5500" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="thumb_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slider_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x428C01" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slider_bg">
+            <fill type="linear" rotation="0">
+              <colors>
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slider_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="40" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="volume_border_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x454545" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+    </colorscheme>
+  </colorschemes>
+  <string_tables>
+    <string_table name="pxabnsnfns10111100111">
+      <string id="acc_cc_hide">Hide captions (Ctrl+Alt+C)</string>
+      <string id="acc_cc_show">Show captions (Ctrl+Alt+C)</string>
+      <string id="acc_correct_choice">%answer% (correct choice)</string>
+      <string id="acc_enter_fullscreen">Enter full-screen (Ctrl+Alt+F)</string>
+      <string id="acc_exit_fullscreen">Exit full-screen (Ctrl+Alt+F)</string>
+      <string id="acc_locked">locked</string>
+      <string id="acc_modern_video_captions">video captions</string>
+      <string id="acc_modern_video_fullscreen">full-screen video</string>
+      <string id="acc_modern_video_mute">mute video</string>
+      <string id="acc_modern_video_pause">pause video</string>
+      <string id="acc_modern_video_pip">picture-in-picture</string>
+      <string id="acc_modern_video_play">play video</string>
+      <string id="acc_modern_video_playback_speed">playback speed</string>
+      <string id="acc_modern_video_settings">video settings</string>
+      <string id="acc_modern_video_transcript">Open</string>
+      <string id="acc_modern_video_volume">video volume</string>
+      <string id="acc_mute">Mute (Ctrl+Alt+M)</string>
+      <string id="acc_next">Next (Ctrl+Alt+Period)</string>
+      <string id="acc_next_visual">Next (Ctrl+Alt+.)</string>
+      <string id="acc_ordinal_eighth">eighth</string>
+      <string id="acc_ordinal_fifth">fifth</string>
+      <string id="acc_ordinal_first">first</string>
+      <string id="acc_ordinal_fourth">fourth</string>
+      <string id="acc_ordinal_ninth">ninth</string>
+      <string id="acc_ordinal_second">second</string>
+      <string id="acc_ordinal_seventh">seventh</string>
+      <string id="acc_ordinal_sixth">sixth</string>
+      <string id="acc_ordinal_tenth">tenth</string>
+      <string id="acc_ordinal_third">third</string>
+      <string id="acc_pause">Pause (Ctrl+Alt+P)</string>
+      <string id="acc_play">Play (Ctrl+Alt+P)</string>
+      <string id="acc_playback_speed">Playback speed</string>
+      <string id="acc_played">%time% played</string>
+      <string id="acc_previous">Previous (Ctrl+Alt+Comma)</string>
+      <string id="acc_previous_visual">Previous (Ctrl+Alt+,)</string>
+      <string id="acc_replay">Replay (Ctrl+Alt+R)</string>
+      <string id="acc_search_input">search</string>
+      <string id="acc_search_result_status">%count% result found for %term%</string>
+      <string id="acc_search_results_status">%count% results found for %term%</string>
+      <string id="acc_select_an_option">Select an option</string>
+      <string id="acc_settings">Settings</string>
+      <string id="acc_skipnavigation">Back to top</string>
+      <string id="acc_slide_progress">slide progress</string>
+      <string id="acc_submit">Submit (Ctrl+Alt+S)</string>
+      <string id="acc_three_image_count_of_total_item_visited">%count% of %total% item visited</string>
+      <string id="acc_three_image_count_of_total_items_visited">%count% of %total% items visited</string>
+      <string id="acc_three_image_step_count_of_total">step %count% of %total%</string>
+      <string id="acc_unmute">Unmute (Ctrl+Alt+M)</string>
+      <string id="acc_video_transcript_list">Transcript</string>
+      <string id="acc_visited">visited</string>
+      <string id="acc_window_close">Close</string>
+      <string id="acc_window_move">Move window</string>
+      <string id="acc_window_options">Options</string>
+      <string id="acc_window_resize">Resize window</string>
+      <string id="accessible_text">Accessible text</string>
+      <string id="acctext_shortcut">Toggle accessible text</string>
+      <string id="action">Action</string>
+      <string id="alt_key">Alt</string>
+      <string id="background_audio">Background audio</string>
+      <string id="background_audio_shortcut">Toggle background audio</string>
+      <string id="clear">Clear and return to menu</string>
+      <string id="close">Close</string>
+      <string id="closed_captions">Captions</string>
+      <string id="closedcaptions_shortcut">Toggle captions</string>
+      <string id="comma_key">Comma</string>
+      <string id="continueresponsive">Continue</string>
+      <string id="ctrl_key">Ctrl</string>
+      <string id="desktop_start">Start Course</string>
+      <string id="disabled_orientation">Please rotate your device</string>
+      <string id="enable_keyboardshortcuts">Enable keyboard shortcuts</string>
+      <string id="filter">Filter</string>
+      <string id="fullscreen_shortcut">Toggle full-screen</string>
+      <string id="glossary">Glossary</string>
+      <string id="keyboardshortcuts">Keyboard Shortcuts</string>
+      <string id="keyboardshortcuts_lower">Keyboard shortcuts</string>
+      <string id="mobile_start">Start Course</string>
+      <string id="modern_video_captions_label">Captions</string>
+      <string id="modern_video_captions_off">Off</string>
+      <string id="modern_video_captions_on">On</string>
+      <string id="modern_video_normal_speed">Normal</string>
+      <string id="modern_video_playback_settings">Video Playback Settings</string>
+      <string id="modern_video_playback_speed_title">Playback Speed</string>
+      <string id="modern_video_settings_close">close video settings</string>
+      <string id="mute_shortcut">Mute / unmute</string>
+      <string id="next">NEXT</string>
+      <string id="next_shortcut">Next</string>
+      <string id="outline">Menu</string>
+      <string id="outline_container">Menu</string>
+      <string id="period_key">Period</string>
+      <string id="playback_speed_normal">Normal</string>
+      <string id="playback_speed_title">Playback Speed</string>
+      <string id="playpause_shortcut">Play / pause</string>
+      <string id="prev">PREV</string>
+      <string id="previous_shortcut">Previous</string>
+      <string id="progress_hour">hour</string>
+      <string id="progress_hours">hours</string>
+      <string id="progress_minute">minute</string>
+      <string id="progress_minutes">minutes</string>
+      <string id="progress_second">second</string>
+      <string id="progress_seconds">seconds</string>
+      <string id="question_mark_key">Question mark</string>
+      <string id="replay_shortcut">Replay</string>
+      <string id="resources">Resources</string>
+      <string id="restart">Restart</string>
+      <string id="resume">Resume</string>
+      <string id="search">Search...</string>
+      <string id="search_in">Search in:</string>
+      <string id="search_results">Search Results</string>
+      <string id="search_toggle">Search</string>
+      <string id="shift_key">Shift</string>
+      <string id="shortcut">Shortcut</string>
+      <string id="shortcuthelp">List keyboard shortcuts</string>
+      <string id="sidebar_toggle">Sidebar Toggle</string>
+      <string id="slide_text_chk">Slide Text</string>
+      <string id="streaming_video_local_playback_learn_more">Learn More</string>
+      <string id="streaming_video_local_playback_republish">To watch this video, use the preview feature in Storyline 360, upload your published output to a server, publish to Review 360, or switch to static video quality.</string>
+      <string id="streaming_video_local_playback_title">Streaming video is unavailable for local playback.</string>
+      <string id="submit">SUBMIT</string>
+      <string id="submit_shortcut">Submit</string>
+      <string id="terms">Terms</string>
+      <string id="three_image_audio">audio</string>
+      <string id="three_image_camera_down">camera moved down</string>
+      <string id="three_image_camera_left">camera moved left</string>
+      <string id="three_image_camera_right">camera moved right</string>
+      <string id="three_image_camera_up">camera moved up</string>
+      <string id="three_image_count_of_total">%count% of %total%</string>
+      <string id="three_image_count_of_total_visited">%count% of %total% visited</string>
+      <string id="three_image_hotspot">hotspot</string>
+      <string id="three_image_instructions">Use the w, a, s, and d keys to move around the 360 degree image. Press the tab key to jump to interactive markers and hotspots.</string>
+      <string id="three_image_interaction">360 degree image interaction</string>
+      <string id="three_image_interaction_free">free exploration mode</string>
+      <string id="three_image_interaction_guided">guided tour mode</string>
+      <string id="three_image_interaction_next">next</string>
+      <string id="three_image_interaction_prev">previous</string>
+      <string id="three_image_label">label</string>
+      <string id="three_image_marker">marker</string>
+      <string id="three_image_pause_audio">pause audio</string>
+      <string id="three_image_pause_video">pause video</string>
+      <string id="three_image_play_audio">play audio</string>
+      <string id="three_image_play_video">play video</string>
+      <string id="three_image_progress_audio">progress</string>
+      <string id="three_image_progress_video">progress</string>
+      <string id="three_image_tooltip">tooltip</string>
+      <string id="three_image_total_item">%total% item</string>
+      <string id="three_image_total_items">%total% items</string>
+      <string id="three_image_video">video</string>
+      <string id="three_image_video_volume">video volume</string>
+      <string id="togglezoom">Toggle zoom to fit</string>
+      <string id="transcript">Notes</string>
+      <string id="transcript_auto_scroll">Autoscroll</string>
+      <string id="transcript_chk">Notes</string>
+      <string id="transcript_show_timestamp">Show timestamps</string>
+      <string id="video_transcript_mobile_label">Transcript</string>
+      <string id="video_transcript_resume_autoscroll">Resume autoscroll</string>
+      <string id="video_transcript_select_track">Select track</string>
+      <string id="video_transcript_title">Transcripts</string>
+      <string id="zoom_to_fit">Zoom to fit</string>
+      <string id="continue">Continue</string>
+      <string id="invalid_prompt_button">OK</string>
+      <string id="invalid_prompt_message">You must complete the question before submitting.</string>
+      <string id="invalid_prompt_title">Invalid Answer</string>
+      <string id="print_prompt_button">OK</string>
+      <string id="print_prompt_title">Enter name</string>
+      <string id="print_prompt_message">Enter your name in the field below:</string>
+      <string id="timer_prompt_button">OK</string>
+      <string id="timer_prompt_title">Time Limit Exceeded</string>
+      <string id="timer_prompt_message">You have reached the time limit set for the quiz. Press 'OK' to continue.</string>
+    </string_table>
+  </string_tables>
+  <fonts>
+    <font name="Lato">
+      <files>
+        <file bold="true" italic="false" />
+        <file bold="false" italic="false" />
+      </files>
+    </font>
+  </fonts>
+  <sounds enabled="true" />
+  <nav_data>
+    <outline>
+      <links>
+        <slidelink slideid="_player.6ZMXV9Mbh4g" displaytext="Introduction" expand="true" type="slide">
+          <links>
+            <slidelink slideid="_player.6ZMXV9Mbh4g.63KH2Fo4SeB" displaytext="Welcome!" expand="false" type="slide" />
+            <slidelink slideid="_player.6ZMXV9Mbh4g.6gm1ZIJ8fXi" displaytext="Main Menu" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6W4wbCpyskr" displaytext="Preparing for the Event" expand="true" type="slide">
+          <links>
+            <slidelink slideid="_player.6W4wbCpyskr.6aDddlZRkap" displaytext="Preparing for the Event" expand="false" type="slide" />
+            <slidelink slideid="_player.6W4wbCpyskr.61rfSLGbPz0" displaytext="Plan Attendance" expand="false" type="slide" />
+            <slidelink slideid="_player.6W4wbCpyskr.6HjL4K9J1kH" displaytext="Planning Your Booth" expand="false" type="slide" />
+            <slidelink slideid="_player.6W4wbCpyskr.5mom4AX873H" displaytext="Exhibitor Kit" expand="false" type="slide" />
+            <slidelink slideid="_player.6W4wbCpyskr.64vBOcYWcKM" displaytext="Tips for Success" expand="false" type="slide" />
+            <slidelink slideid="_player.6W4wbCpyskr.6Kn4mojPFGX" displaytext="Common Pitfalls" expand="false" type="slide" />
+            <slidelink slideid="_player.6W4wbCpyskr.6g4CCpaMMcO" displaytext="First-Timer Tips" expand="false" type="slide" />
+            <slidelink slideid="_player.6W4wbCpyskr.63IRaDtNJTp" displaytext="Networking Highlights" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.5dkAOayv9oz" displaytext="Scheduler" expand="true" type="slide">
+          <links>
+            <slidelink slideid="_player.5dkAOayv9oz.5lpXL7KjhpE" displaytext="Meeting Scheduler" expand="false" type="slide" />
+            <slidelink slideid="_player.5dkAOayv9oz.5ZLXLQq09re" displaytext="Pre-Scheduling Strategy" expand="false" type="slide" />
+            <slidelink slideid="_player.5dkAOayv9oz.69qQk65Xvll" displaytext="Scheduler Tutorials" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6FfWVsJFfig" displaytext="Recomended Discussion Topics" expand="true" type="slide">
+          <links>
+            <slidelink slideid="_player.6FfWVsJFfig.5txpuTYbNqv" displaytext="Recommended Discussion Topics" expand="false" type="slide" />
+            <slidelink slideid="_player.6FfWVsJFfig.6npbM6JiyyJ" displaytext="I’m a Manufacturer" expand="false" type="slide" />
+            <slidelink slideid="_player.6FfWVsJFfig.63uf6e00SoB" displaytext="I’m a Distributor" expand="false" type="slide" />
+            <slidelink slideid="_player.6FfWVsJFfig.5bHexlAYxru" displaytext="I’m an Independent Manufacturer Rep" expand="false" type="slide" />
+            <slidelink slideid="_player.6FfWVsJFfig.6buebouIWvu" displaytext="I’m a Service Provider" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.5dQl9jiNnhf" displaytext="Resources" expand="true" type="slide">
+          <links>
+            <slidelink slideid="_player.5dQl9jiNnhf.65lCS7AK7ka" displaytext="Resources" expand="false" type="slide" />
+            <slidelink slideid="_player.5dQl9jiNnhf.61SzccPDtKW" displaytext="Quick Links" expand="false" type="slide" />
+            <slidelink slideid="_player.5dQl9jiNnhf.6Uy7f8PYshN" displaytext="CONTACT US" expand="false" type="slide" />
+            <slidelink slideid="_player.5dQl9jiNnhf.6GKaBe96OEO" displaytext="THANK YOU!" expand="false" type="slide" />
+          </links>
+        </slidelink>
+      </links>
+    </outline>
+    <search>
+      <slidetext slideid="6ZMXV9Mbh4g.63KH2Fo4SeB" slidebank="false" type="slide">   networking  playbook interactive start start start start start start</slidetext>
+      <slidetext slideid="6ZMXV9Mbh4g.6gm1ZIJ8fXi" slidebank="false" type="slide">      preparing for isa25     networking highlights     meeting scheduler     discussion topics     resources    click on any playbook section on this slide or use the left-hand navigation to jump to specific topics. watch for buttons, icons, and hotspots. clicking them reveals tips, tools, and resources. how to use this playbook the menu item text resides on the “normal” state of the rectangle. select the menu item, click the states tab and then select edit states.  main menu </slidetext>
+      <slidetext slideid="6W4wbCpyskr.6aDddlZRkap" slidebank="false" type="slide"> in this section, you’ll find practical guidance to help you get ready for the event. from booth planning to pre-scheduling strategies, we’ve got you covered.   preparing for the event </slidetext>
+      <slidetext slideid="6W4wbCpyskr.61rfSLGbPz0" slidebank="false" type="slide"> available for booking until february 27, 2025.  enjoy a discounted rate of $259 + tax book your stay at the gaylord opryland resort and convention center through the official room block.  book accommodations         book accommodations book accommodations book accommodations book accommodations book accommodations book accommodations book your stay the room block can fill up quickly, so secure your reservation today.    discounted rate: $259 available until february 27, 2025  beware of unauthorized hotel solicitations! quick tip  register now! register now! register now! register now! register now! register now!  meeting slots fill up fast, so staying ahead ensures you don’t miss out on key connections! the scheduler tool launches approximately 4 weeks before the event.  by registering early, you’ll secure your spot on the attendee list and gain access to the meeting scheduler. register early         register now! register now! register now! register now! register now! register now! register today don’t delay! register now and secure your spot today. click the button below to go to the registration page on the website.     we have secured overflow lodging at the nearby hyatt place from march 30 to april 2.  book your stay at the gaylord opryland resort and convention center through the official room block.  book accommodations  quick tip beware of unauthorized hotel solicitations!         book now book now book now book now book now book now  meeting slots fill up fast, so staying ahead ensures you don’t miss out on key connections! the scheduler tool launches approximately 4 weeks before the event.  by registering early, you’ll secure your spot on the attendee list and gain access to the meeting scheduler. register early        then, hold an internal meeting to align on strategies and objectives, ensuring everyone is set up to maximize their time at the event.  start by deciding which team members and leadership should attend based on your event goals.  align your team  register early for isa25 align your team     plan attendance planning your attendance register early for isa25 planning your attendance planning and preparation are key to making the most of the event.  start by deciding which team members or leadership should attend based on your event goals. then, hold an internal meeting to align on strategies and objectives, ensuring everyone is set up for success. register early for isa25 planning and preparation are key to making the most of the event.  start by deciding which team members or leadership should attend based on your event goals. then, hold an internal meeting to align on strategies and objectives, ensuring everyone is set up for success. click each button to learn more.  align your team align your team align your team align your team align your team align your team register  register  register  register  register  register  book accommodations book accommodations book accommodations book accommodations book accommodations book accommodations</slidetext>
+      <slidetext slideid="6W4wbCpyskr.6HjL4K9J1kH" slidebank="false" type="slide"> view discussion topics view discussion topics view discussion topics view discussion topics view discussion topics view discussion topics ready to see the topics now?  quick tip for tips on discussions to have during your booth meetings, visit the recommended discussion topics section.             stay on track by reviewing the exhibit schedule for move-in, move-out, and exhibit hall hours. exhibit schedule  exhibit schedule view schedule view schedule view schedule view schedule view schedule view schedule  exhibitor move-out wednesday, april 2, 2025 3:00 pm - 6:00 pm *breakdown prior to 3:00 pm is strictly prohibited. freight reroute all outbound carriers must be checked in by 5:00 pm,  wednesday, april 2, 2025.  exhibit schedule exhibitor move-in monday, march 31, 2025 12:00 pm - 4:00 pm tuesday, april 1, 2025 6:00 am - 7:45 am exhibit hall hours tuesday, april 1, 2025 1:45 pm - 5:30 pm wednesday, april 2, 2025 8:00 am - 12:00 pm     stay on track by reviewing the exhibit schedule for move-in, move-out, and exhibit hall hours. exhibit schedule  exhibit schedule view schedule view schedule view schedule view schedule view schedule view schedule                booth locations maximize your booth’s impact by selecting the right location.   if you’re looking for additional space, opt for a spacious 20-by-30 with 8-foot piped and draped walls, providing ample privacy and room for larger meetings.  need extra space?   if you prefer a more private setting, booths toward the back of the hall offer a quieter environment.  private settings   for increased foot traffic, consider premium spots near the entrance, activation stations, or the networking lounge.  increased foot traffic  exhibit hall booths are available for all company types.  manufacturers attending isa25 are required  to purchase a booth.   purchase booth purchase booth purchase booth purchase booth purchase booth purchase booth view floor plan view floor plan view floor plan view floor plan view floor plan view floor plan   exhibit hall booths are available for all company types.  manufacturers attending are required  to purchase a booth.  your private meeting hub  private meeting hub  purchase booth purchase booth purchase booth purchase booth purchase booth purchase booth view floor plan view floor plan view floor plan view floor plan view floor plan view floor plan               your booth is your headquarters.  the centerpiece of your presence at the event.  click each icon for best practices and tips. your private meeting hub ideal booth location exhibit schedule  planning your booth        </slidetext>
+      <slidetext slideid="6W4wbCpyskr.5mom4AX873H" slidebank="false" type="slide">these key pages give you essential details on setup, booth configurations, and key resources to help you optimize your exhibit space.  key pages in exhibitor kit page 2: important deadlines, exhibiting schedule, booth package inclusions, and shipping information page 4: vendor ordering information. services include electrical, internet, av, overhead rigging, and lead retrieval page 6: shepard ordering portal. access shepard’s portal to purchase additional furniture, structures, and other booth needs (detailed instructions included in kit) pages 19-20: shipping labels pages 30-41: furnishings catalog pages 45-52: structure options    view discussion topics view discussion topics view discussion topics view discussion topics view discussion topics view discussion topics ready to see the topics now?  quick tip for tips on discussions to have during your booth meetings, visit the recommended discussion topics section.     complimentary basic wireless internet is available throughout the gaylord opryland resort &amp; convention center.  these key pages give you essential details on setup, booth configurations, and key resources to help you optimize your exhibit space. key pages key pages key pages key pages key pages key pages      the exhibitor kit provides everything you need to customize your booth, from furniture and signage to audio-visual equipment and branding elements.  download exhibitor kit download exhibitor kit download exhibitor kit download exhibitor kit download exhibitor kit download exhibitor kit click each icon for best practices and tips. key pages internet access  exhibitor kit                 </slidetext>
+      <slidetext slideid="6W4wbCpyskr.64vBOcYWcKM" slidebank="false" type="slide"> your job at the event is to generate results, whether its:  meetings  leads  demos “i’m just here for customer research”  make your company’s investment worthwhile.      during the meeting, discuss:  who you spoke to what you talked about follow-up actions  daily game plan &amp; retro meetings daily retros are a game changer!              research who you want to meet with.  have a game plan ready for how you’ll engage with them.  use your time wisely preparation is everything, so don’t leave it to chance.          preparation is key preparation is key preparation is key preparation is key preparation is key preparation is key daily retrospective meetings daily retrospective meetings daily retrospective meetings daily retrospective meetings daily retrospective meetings daily retrospective meetings everyone’s in sales everyone’s in sales everyone’s in sales everyone’s in sales everyone’s in sales everyone’s in sales  click each tip to uncover strategies. what makes an exhibitor successful?   top 3 tips for success      </slidetext>
+      <slidetext slideid="6W4wbCpyskr.6Kn4mojPFGX" slidebank="false" type="slide">pre-show and post-show marketing  maximize value by publicizing your participation. follow up after the event!  one of the biggest mistakes brands make is under-marketing their presence.  preparation is everything, so don’t leave it to chance.    engage attendees with meaningful conversations.  add value before you talking about your product or service.  focus on building connections.  avoid the trap of jumping straight into features and benefits during meetings. preparation is everything, so don’t leave it to chance.    actively engage people and make your booth or presence stand out. create a memorable experience. many brands assume that their presence alone will draw interest. preparation is everything, so don’t leave it to chance.     click each button to learn more. avoid these common pitfalls main character syndrome main character syndrome main character syndrome main character syndrome main character syndrome main character syndrome pitch-slapping pitch-slapping pitch-slapping pitch-slapping pitch-slapping pitch-slapping under-marketing your presence under-marketing your presence under-marketing your presence under-marketing your presence under-marketing your presence under-marketing your presence  common mistakes     </slidetext>
+      <slidetext slideid="6W4wbCpyskr.6g4CCpaMMcO" slidebank="false" type="slide">reach out to new contacts to maintain connections on linkedin. follow-up is key! make sure to send emails and set up calls post-event. post-event follow up  08 rest and recharge. allow time to relax and process information. take breaks 07 follow the hashtag. engage with event-related content and connect with others online. share your experience. stay engaged on socials 06 download the event app for real-time updates, session information, and networking features.  use the app to find and message other attendees use the event app 05 join sessions that align with your interests and goals.  attend education sessions 04 explore booths. pre-schedule meetings. ask questions. visit the exhibit hall 03 introduce yourself and initiate conversations. join conversations and engage in discussions to expand your network. network actively 02 review the agenda ahead of time and set goals for the event.  dress appropriately: business casual + comfortable shoes.  bring essential items (business cards, notebook, pen, etc.) plan ahead 01     08     07     06     05     04     03     02     01  don’t worry! we’ve compiled essential tips to help first-time attendees and exhibitors navigate the event like a pro click each tip for more information new to our events?  first-timer tips</slidetext>
+      <slidetext slideid="6W4wbCpyskr.63IRaDtNJTp" slidebank="false" type="slide">     receptions     the exchange     golf outing     annual partners     grand ole opry     opening party opening party tuesday april 1 5:30pm - 8:30pm  networking receptions &amp; open evening get ready for an exciting evening of networking at the gaylord opryland! with receptions at staggered times, you can join all the celebrations. you may also choose to make your own dinner plans and network at your own pace. it’s your evening, make the most of it.  open evening:  explore nashville open evening:  explore nashville open evening:  explore nashville open evening:  explore nashville open evening:  explore nashville open evening:  explore nashville el after-dinner drinks el after-dinner drinks el after-dinner drinks el after-dinner drinks  time: 7:30 pm location: fuse sports bar about: grab a drink, connect with fellow next-gen leaders and build new connections in a fun, relaxed setting. isa is picking up the tab for drinks, so all you need to bring is yourself! food is on your own. emerging leaders (el) after-dinner drinks  el after-dinner drinks el after-dinner drinks el after-dinner drinks wii cocktail reception wii cocktail reception wii cocktail reception wii cocktail reception  time: 6:30 pm location: crystal gazebo about: connect with inspiring women leaders in the beautiful crystal gazebo, surrounded by lush greenery. share stories and build lasting relationships in this stunning setting.  women in industry  (wii) reception  wii cocktail reception wii cocktail reception wii cocktail reception ven reception ven reception ven reception  time: 5:30 pm location: exhibit hall c1 about: celebrate our newest network and toast to our veterans. everyone is welcome to join this special gathering right on the show floor following an afternoon of exhibiting.  veterans empowerment network (ven) reception  ven reception ven reception ven reception     receptions     the exchange     golf outing     annual partners     grand ole opry     opening party  tuesday april 1 12:00 pm - 1:30 pm the exchange: a networking lunch join us for a unique networking opportunity designed for intentional, topic-driven connections. during online registration, you will have the opportunity to select a discussion topic of your choice, isa will thoughtfully pair you with industry peers who share similar interests. this structured buffet lunch is crafted to be purposeful, insightful, and energized.    this year’s topics digital transformation and ai integration talent management and workforce evolution sustainability and esg economic uncertainty and geopolitical risks  this year’s topics digital transformation and ai integration talent management and workforce evolution sustainability and esg economic uncertainty and geopolitical risks * no additional cost     receptions     the exchange     golf outing     annual partners     grand ole opry     opening party  monday march 31 8:00 am - 2:30 pm charity golf outing at gaylord springs this year’s outing features an 8:00 am shotgun start in a scramble format, complete with games, prizes, and raffles. enjoy breakfast, lunch, and on-course beverages to keep the energy high, followed by a 19th-hole reception with an open bar and award presentations. * add on during registration 8:00 am shotgun start games, prizes, &amp; raffles breakfast and lunch on-course beverages 19th hole reception 8:00 am shotgun start games, prizes, &amp; raffles breakfast and lunch on-course beverages 19th hole reception     receptions     the exchange     golf outing     annual partners     grand ole opry     opening party  monday march 31 3:30 - 4:00 pm annual partners toast exclusive for annual partners, taking place on the main stage in the governor’s ballroom. this event will feature pre-poured drinks and a meet-and-greet with herm edwards, the legendary football coach and keynote speaker. *invite only      receptions     the exchange     golf outing     annual partners     grand ole opry     opening party monday march 31 12:00 - 1:00pm private 45-minute backstage tour exclusive nashville t-shirt private shuttle  private 45-minute backstage tour exclusive nashville t-shirt private shuttle  grand ole opry backstage tour explore iconic areas like the famous opry stage and dressing rooms of legendary artists, all while learning fascinating stories about the history and traditions of this beloved venue. the tour culminates with a chance to stand where the stars have performed - a must-see for any country music fan!  cruise down the cumberland river aboard the iconic general jackson showboat. after docking at riverfront park in downtown nashville, you can either hop on a shuttle back to the resort or stay and explore the city’s famous nightlife. opening party on the general jackson showboat     receptions     the exchange     golf outing     annual partners     grand ole opry     opening party  live band open bar casino games buffet  live band open bar casino games buffet  monday march 31 6:30 - 9:00 pm  networking highlights</slidetext>
+      <slidetext slideid="5dkAOayv9oz.5lpXL7KjhpE" slidebank="false" type="slide"> welcome to the meeting scheduler section. here, you’ll find practical guidance to help you get ready for the event.   meeting scheduler </slidetext>
+      <slidetext slideid="5dkAOayv9oz.5ZLXLQq09re" slidebank="false" type="slide"> individual attendees still receive email notifications.  request this feature during booth purchase for companies bringing multiple attendees, designating a scheduling administrator is a great option for coordinated meeting management.  coordinated meeting management  quick tip admin access is only accessible through the browser version and is not supported  on the mobile app.    onsite, you will have access to your personalized calendar through the mobile app.  every isa25 attendee can independently schedule, accept, or decline meeting requests.  scheduling your own meetings        explore the two scheduling options available to find the best fit for your team’s needs:   pre-scheduling strategy the scheduler tool is your way to connect with key contacts and arrange meaningful conversations before  the event begins.  maximize your time register early for isa25 maximize your time individual meeting management individual meeting management individual meeting management individual meeting management individual meeting management individual meeting management scheduling administrator scheduling administrator scheduling administrator scheduling administrator scheduling administrator scheduling administrator</slidetext>
+      <slidetext slideid="5dkAOayv9oz.69qQk65Xvll" slidebank="false" type="slide">scheduling administrator  accepting &amp; declining   scheduling appointments  making connections  update your profile update your profile                                welcome         scheduler tutorials    click the icons on the left to view the tutorials.</slidetext>
+      <slidetext slideid="6FfWVsJFfig.5txpuTYbNqv" slidebank="false" type="slide"> the following recommendations outline key topics to explore based on your role and the type of meeting-whether you’re reconnecting with  existing partners or engaging in new     prospecting discussions.   recommended discussion topics </slidetext>
+      <slidetext slideid="6FfWVsJFfig.6npbM6JiyyJ" slidebank="false" type="slide"> value proposition product innovation markets served differentiators sales team coverage erp capabilities growth objectives e-commerce support  corporate updates sales performance updates on key initiatives pipeline review field feedback end-user targets marketing delivery ideas for joint growth  if you have imrs present at the event, invite them to sit in on meetings.  quick tip   pre-show research is key! quick tip   corporate updates sales performance updates on key initiatives pipeline review field feedback end-user targets marketing delivery ideas for joint growth  if you have imrs present at the event, invite them to sit in on meetings.  quick tip   i’m a  manufacturer click to reveal discussion ideas tailored to the relationship type.  your booth meetings are an opportunity to: build strategic partnerships showcase product innovations align value proposition with customer needs   recommended discussion topics existing relationship meeting existing relationship meeting existing relationship meeting existing relationship meeting existing relationship meeting existing relationship meeting new prospecting meeting new prospecting meeting new prospecting meeting new prospecting meeting new prospecting meeting new prospecting meeting</slidetext>
+      <slidetext slideid="6FfWVsJFfig.63uf6e00SoB" slidebank="false" type="slide"> current category requirements current category overlap category analysis potential relationship strategy relationship expectations identified obstacles follow-up cadence   an open mind and interest in asking questions is critical. quick tip   set a schedule for follow-ups. quick tip  current state year-end projection pipeline review project review corporate updates go-to marketing strategy conversations review supply chain current issues future issues ideas for joint growth action steps    set a schedule for follow-ups. quick tip  current state year-end projection pipeline review project review corporate updates go-to marketing strategy conversations review supply chain current issues future issues ideas for joint growth action steps   i’m a  distributor click to reveal discussion ideas tailored to the relationship type.  your booth meetings are an opportunity to deepen relationships with manufacturers and expand your offerings.    recommended discussion topics existing relationship meeting existing relationship meeting existing relationship meeting existing relationship meeting existing relationship meeting existing relationship meeting new prospecting meeting new prospecting meeting new prospecting meeting new prospecting meeting new prospecting meeting new prospecting meeting</slidetext>
+      <slidetext slideid="6FfWVsJFfig.5bHexlAYxru" slidebank="false" type="slide">  prospecting existing relationship top principles swot top growing skus outstanding issues available resources training capabilities  current needs training inventory management national &amp; regional conventions, expos &amp; open houses tech info/ recommendations prospecting existing relationship swot sales projections top distributors/end users top growing accounts next quarter goals needed &amp; changed resources   expectations geographical territories competitive landscape principle relationship with other imrs (previous &amp; current) house accounts  prospecting existing relationship top principles swot top growing skus outstanding issues available resources training capabilities  current needs training inventory management national &amp; regional conventions, expos &amp; open houses tech info/ recommendations  i’m an independent manufacturer rep click to reveal discussion ideas . as an imr, your meetings should focus on: deepening relationships identifying opportunities for growth providing market insights.   be prepared to showcase your portfolio! distributor meetings distributor meetings distributor meetings distributor meetings distributor meetings distributor meetings manufacturer meeting manufacturer meeting manufacturer meeting manufacturer meeting manufacturer meeting manufacturer meeting  recommended discussion topics</slidetext>
+      <slidetext slideid="6FfWVsJFfig.6buebouIWvu" slidebank="false" type="slide">  current state challenges problems to solve new innovations action plan meeting closure schedule follow-up meetings on the spot current state stakeholders &amp; decision makers potential areas of fit open discussion and questions arrange for follow-up  current state challenges problems to solve new innovations action plan meeting closure schedule follow-up meetings on the spot  i’m a  service provider click to reveal discussion ideas. demonstrate how your solutions can enhance productivity, efficiency, and profitability. approach these discussions as a consultative conversation where you listen, assess needs, and propose impactful solutions.   recommended discussion topics existing relationship meetings existing relationship meetings existing relationship meetings existing relationship meetings existing relationship meetings existing relationship meetings new prospect meeting new prospect meeting new prospect meeting new prospect meeting new prospect meeting new prospect meeting</slidetext>
+      <slidetext slideid="5dQl9jiNnhf.65lCS7AK7ka" slidebank="false" type="slide">  here are some resources including quick links and ways to contact us with questions.  additional resources </slidetext>
+      <slidetext slideid="5dQl9jiNnhf.61SzccPDtKW" slidebank="false" type="slide"> download my badge download my badge download my badge download my badge download my badge download my badge already registered?  attendee badge once you're registered, don't forget to download your attendee badge and share it on linkedin or other social media platforms! it's a great way to show your participation and connect with other attendees before the event. plus, it's a fantastic networking tool as you promote your involvement.     watch now watch now watch now watch now watch now watch now trade show webinar watch this recorded discussion on one of the most talked-about topics in the industry-trade shows. this session delves into the ways brands can take their trade show and event strategies to the next level using innovative marketing techniques. you’ll discover actionable insights on how to supercharge your presence at these events, increase your visibility, and boost your growth efforts. whether you’re a seasoned exhibitor or new to the trade show scene, this session will provide valuable strategies to help you stand out and make a lasting impact.   quick links  click the buttons below to review the resources. faqs faqs faqs faqs faqs faqs trade show webinar trade show webinar trade show webinar trade show webinar trade show webinar trade show webinar attendee badge attendee badge attendee badge attendee badge attendee badge attendee badge registration registration registration registration registration registration accommodations accommodations accommodations accommodations accommodations accommodations agenda agenda agenda agenda agenda agenda exhibit exhibit exhibit exhibit exhibit exhibit sponsorship sponsorship sponsorship sponsorship sponsorship sponsorship social media tool kit social media tool kit social media tool kit social media tool kit social media tool kit social media tool kit   additional resources</slidetext>
+      <slidetext slideid="5dQl9jiNnhf.6Uy7f8PYshN" slidebank="false" type="slide">   if you have any questions or need assistance, here’s who to reach out to: director of membership &amp; business strategy jstrobo@isapartners.org joby strobo director of finance &amp; administration jjones@isapartners.org jennifer jones director of events dbarr@isapartners.org destani barr  contact us   </slidetext>
+      <slidetext slideid="5dQl9jiNnhf.6GKaBe96OEO" slidebank="false" type="slide">restart restart restart restart restart restart register  register  register  register  register  register  thank you for taking the time to engage with this resource. we look forward to seeing you!  thank you!</slidetext>
+    </search>
+  </nav_data>
+  <resource_data description="&lt;p align='left'&gt;&lt;font face='Lato' style='font-size: 11px;' size='11' color='#BABBBA'&gt;Here are some useful links and documents:&lt;/font&gt;&lt;/p&gt;">
+    <resources>
+      <resource url="story_content/external_files/ISA25-Networking-Playbook.pdf" image="story_content/6n5e5dGLwFt.png" title="ISA25 Networking Playbook" />
+      <resource url="story_content/external_files/ISA25 Exhibitor Kit.pdf" image="story_content/5sr65SZlZoL.png" title="ISA25 Exhibitor Kit" />
+    </resources>
+  </resource_data>
+  <transcript_data />
+  <glossary_data />
+</bwFrame>
